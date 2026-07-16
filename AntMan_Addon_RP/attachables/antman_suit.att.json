@@ -1,0 +1,23 @@
+{
+	"format_version": "1.8.0",
+	"minecraft:attachable": {
+		"description": {
+			"identifier": "antman:antman_suit",
+			"materials": {
+				"default": "armor",
+				"enchanted": "armor_enchanted"
+			},
+			"textures": {
+				"default": "textures/models/antman",
+				"enchanted": "textures/misc/enchanted_actor_glint"
+			},
+			"geometry": {
+				"default": "geometry.antman_suit"
+			},
+			"scripts": {
+				"parent_setup": "variable.chest_layer_visible = 1.0; variable.leg_layer_visible = 1.0; variable.boot_layer_visible = 1.0;"
+			},
+			"render_controllers": ["controller.render.armor"]
+		}
+	}
+}

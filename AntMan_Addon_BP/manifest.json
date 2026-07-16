@@ -1,0 +1,39 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "AntMan Addon",
+		"description": "Made by:Univeral Craft Studios",
+		"uuid": "ae021ed1-26de-4be2-a9d1-48b9aff094bd",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 21, 0]
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "600d0a13-3670-4aa3-a4d7-669bc3d1c019",
+			"version": [1, 0, 0]
+		},
+		{
+			"type": "script",
+			"uuid": "ed0129db-32f7-4f18-bc3a-6f11f8856c7e",
+			"version": [1, 0, 0],
+			"language": "javascript",
+			"entry": "scripts/main.js"
+		}
+	],
+	"capabilities": ["script_eval"],
+	"dependencies": [
+		{
+			"uuid": "3953ce7e-2215-4b67-9328-2a128a51be49",
+			"version": [1, 0, 0]
+		},
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.8.0"
+		},
+		{
+			"module_name": "@minecraft/server-ui",
+			"version": "2.1.0"
+		}
+	]
+}

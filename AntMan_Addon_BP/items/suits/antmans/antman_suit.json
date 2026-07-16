@@ -1,0 +1,23 @@
+{
+	"format_version": "1.21.60",
+	"minecraft:item": {
+		"description": {
+			"identifier": "antman:antman_suit",
+			"menu_category": {
+				"category": "equipment",
+				"group": "minecraft:itemGroup.name.chestplate"
+			}
+		},
+		"components": {
+			"minecraft:icon": "antman_suit",
+			"minecraft:display_name": {
+				"value": "Antman suit"
+			},
+			"minecraft:wearable": {
+				"slot": "slot.armor.chest",
+				"protection": 19
+			},
+			"minecraft:max_stack_size": 1
+		}
+	}
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.antman_suit": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "antman": "query.is_item_name_any('slot.armor.chest', 0, 'antman:antman_suit')"
+            }
+          ]
+        },
+        "antman": {
+          "on_entry": [
+            "/replaceitem entity @s slot.hotbar 0 antman:antman_left_button 1 0 {\"minecraft:item_lock\":{\"mode\":\"lock_in_slot\"}, \"keep_on_death\":{}}",
+            "/replaceitem entity @s slot.hotbar 8 antman:antman_right_button 1 0 {\"minecraft:item_lock\":{\"mode\":\"lock_in_slot\"}, \"keep_on_death\":{}}"
+          ],
+          "on_exit": [
+            "/clear @s antman:antman_left_button",
+            "/clear @s antman:antman_right_button"
+          ],
+          "transitions": [
+            {
+              "default": "!query.is_item_name_any('slot.armor.chest', 0, 'antman:antman_suit')"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

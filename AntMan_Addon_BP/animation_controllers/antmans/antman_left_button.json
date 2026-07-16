@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.antman_grow": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "antman_grow": "query.is_item_name_any('slot.armor.chest', 0, 'antman:antman_suit') && query.is_item_name_any('slot.weapon.mainhand', 0, 'antman:antman_left_button') && query.is_using_item"
+            }
+          ]
+        },
+        "antman_grow": {
+          "on_entry": [
+            "/playsound random.click @s",
+            "/event entity @s grow_mode"
+          ],
+          "transitions": [
+            {
+              "default": "!query.is_item_name_any('slot.weapon.mainhand', 0, 'antman:antman_left_button') && !query.is_using_item"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

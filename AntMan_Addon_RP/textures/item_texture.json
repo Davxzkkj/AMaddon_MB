@@ -1,0 +1,15 @@
+{
+	"resource_pack_name": "AntMan_Addon",
+	"texture_name": "atlas.items",
+	"texture_data": {
+		"antman_suit": {
+			"textures": "textures/items/antman_suit"
+		},
+		"antman_left_button": {
+			"textures": "textures/items/antman_left_button"
+		},
+		"antman_right_button": {
+			"textures": "textures/items/antman_right_button"
+		}
+	}
+}
